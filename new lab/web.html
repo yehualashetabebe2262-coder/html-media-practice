@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering HTML Basics - Part II</title>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My HTML Practice Website</h1>
+        <nav>
+            <a href="#headings">Headings</a> | 
+            <a href="#lists">Lists</a> | 
+            <a href="#media">Media</a> | 
+            <a href="#contact">Contact Form</a>
+        </nav>
+    </header>
+
+    <hr> <section id="headings">
+        <h2>2.5: Headings Hierarchy Example</h2>
+        <h3>Subsection Heading (H3)</h3>
+        <h4>Minor Heading (H4)</h4>
+        <h5>Very Small Heading (H5)</h5>
+        <h6>Smallest Heading (H6)</h6>
+    </section>
+
+    <hr>
+
+    <section id="lists">
+        <h2>2.3: Working with HTML Lists</h2>
+        
+        <h3>My Favorite Fruits (Unordered)</h3>
+        <ul>
+            <li>Apples</li>
+            <li>Bananas</li>
+            <li>Strawberries</li>
+        </ul>
+
+        <h3>Steps to Learn Coding (Ordered)</h3>
+        <ol>
+            <li>Learn HTML basics</li>
+            <li>Practice daily by coding layouts</li>
+            <li>Build real-world projects</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <section id="media">
+        <h2>2.6 & 2.7: Media Elements (Images, Videos & IFrames)</h2>
+        
+        <div>
+            <h3>Embedding an Image</h3>
+            <img src="https://picsum.photos/400/200" alt="A beautiful placeholder scenery shot">
+        </div>
+
+        <div>
+            <h3>Embedding a Video</h3>
+            <video width="320" height="240" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div>
+            <h3>Embedding an External Page (IFrame)</h3>
+            <iframe src="https://example.com" width="400" height="200" title="Example Website Embed"></iframe>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>2.7: HTML Form Element</h2>
+        <form action="#" method="POST">
+            <div>
+                <label for="username">Your Name:</label>
+                <input type="text" id="username" name="username" placeholder="Enter your full name">
+            </div>
+            <br>
+            <div>
+                <label for="useremail">Your Email:</label>
+                <input type="email" id="useremail" name="useremail" placeholder="example@email.com">
+            </div>
+            <br>
+            <button type="submit">Submit Form Data</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 My Web Development Class. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
